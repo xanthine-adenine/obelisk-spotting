@@ -1,2 +1,2 @@
 # obelisk-spotting
-Automating obelisk identification using AI
+Automating [obelisk](https://en.wikipedia.org/wiki/Obelisk_(biology)) identification using AI.
